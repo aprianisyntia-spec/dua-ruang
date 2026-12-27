@@ -1,44 +1,4 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dua Ruang — Ruang Khusus untuk Berdua</title>
-<style>
-:root{--ivory:#f8f4ef;--beige:#e9dcd2;--pink:#d9b9b7;--rose:#a77d7b;--brown:#594b47;--muted:#80615f;--white:#fffdfb}
-*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--brown);font-family:Arial,sans-serif;line-height:1.6}
-h1,h2,h3,.brand{font-family:Georgia,serif;font-weight:400;line-height:1.15}a{color:inherit;text-decoration:none}
-.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #e4d8cf}
-.brand{font-size:27px;color:var(--rose)}.navlinks{display:flex;gap:22px;font-size:13px;color:var(--muted)}
-.btn{display:inline-block;border:0;border-radius:30px;padding:13px 22px;background:var(--rose);color:white;cursor:pointer;font-weight:600}.btn.alt{background:transparent;color:var(--muted);border:1px solid #cbb8ae}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;padding:70px 0 55px}.eyebrow{letter-spacing:2px;font-size:11px;color:var(--rose);font-weight:bold}
-h1{font-size:clamp(42px,6vw,68px);margin:15px 0;color:var(--brown)}.lead{color:var(--muted);font-size:17px;max-width:500px}
-.heroimg{min-height:360px;border-radius:190px 190px 18px 18px;background:linear-gradient(145deg,#e8d8ce,#c9a9a2);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px;color:#fff;position:relative;overflow:hidden}
-.heroimg:before,.heroimg:after{content:"";position:absolute;border:1px solid #fff8;border-radius:50%;width:260px;height:260px}.heroimg:after{width:190px;height:190px}
-.heroimg span{font:italic 27px Georgia;z-index:1;max-width:250px}
-.center{text-align:center;padding:55px 0}.center h2{font-size:38px;margin:8px 0 14px}.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0}.card{background:var(--white);border:1px solid #eee4dd;border-radius:17px;padding:22px;min-height:145px}.ico{font-size:25px;color:var(--rose)}.card h3{font-size:21px;margin:9px 0}.card p{font-size:13px;color:var(--muted);margin:0}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.step{padding:24px;background:var(--beige);border-radius:16px}.step b{color:var(--rose)}
-.cta{background:#eee2da;border-radius:24px;padding:45px;text-align:center;margin:55px 0}.cta h2{font-size:38px;margin:0 0 12px}
-footer{border-top:1px solid #e4d8cf;padding:25px 0;color:var(--muted);font-size:12px;text-align:center}
-#app{display:none}.dashhead{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.dashhero{background:#eee2da;border-radius:20px;padding:28px;margin:20px 0}.dashhero h1{font-size:38px;margin:8px 0}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:var(--white);border:1px solid #eee4dd;padding:22px;border-radius:16px;cursor:pointer}.tile:hover{border-color:var(--rose)}.tile h3{margin:8px 0}.panel{margin:20px 0;padding:24px;background:var(--white);border:1px solid #eee4dd;border-radius:16px}.panel input,.panel textarea,.panel select{width:100%;padding:12px;border:1px solid #ddcec4;border-radius:10px;background:#fffdfa;margin:7px 0 12px;font:inherit;color:var(--brown)}.panel textarea{min-height:95px}.hidden{display:none}.back{background:none;border:0;color:var(--rose);cursor:pointer;font-weight:bold;padding:8px 0}
-@media(max-width:720px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:45px 0}.heroimg{min-height:250px}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}.center{padding:35px 0}.cta{padding:30px 20px}}
-@media(max-width:420px){.tiles{grid-template-columns:1fr}.grid{gap:9px}.card{padding:16px}}
-</style></head>
-<body>
-<div id="landing">
-<header class="wrap nav"><div class="brand">Dua Ruang.</div><nav class="navlinks"><a href="#fitur">Fitur</a><a href="#cara">Cara Kerja</a><a href="#tentang">Tentang</a></nav><button class="btn" onclick="showApp()">Coba Demo</button></header>
-<main class="wrap">
-<section class="hero"><div><div class="eyebrow">RUANG KHUSUS UNTUK BERDUA</div><h1>Setiap kisah cinta punya ruangnya sendiri.</h1><p class="lead">Tempat untuk berbagi cerita, menjaga komunikasi, menyimpan kenangan, dan merencanakan masa depan bersama.</p><button class="btn" onclick="showApp()">Jelajahi Ruang Kita ↗</button> <a class="btn alt" href="#fitur">Lihat Fitur</a></div><div class="heroimg"><span>Tempat cerita kalian tumbuh, satu kenangan demi satu kenangan.</span></div></section>
-<section id="tentang" class="center"><div class="eyebrow">TENTANG DUA RUANG</div><h2>Lebih dari sekadar website.</h2><p class="muted">Satu ruang digital untuk dua orang yang ingin terus terhubung, meski jarak dan kesibukan kadang memisahkan.</p></section>
-<section id="fitur"><div class="center"><div class="eyebrow">DI DALAM RUANG KALIAN</div><h2>Hal kecil yang berarti.</h2><p class="muted">Semua yang kalian butuhkan untuk merawat cerita bersama.</p></div><div class="grid">
-<div class="card"><div class="ico">♡</div><h3>Permainan Pasangan</h3><p>Truth or Dare, tebak pasangan, dan permainan seru lainnya.</p></div>
-<div class="card"><div class="ico">✉</div><h3>Obrolan Mendalam</h3><p>Pertanyaan untuk saling memahami dan membicarakan masa depan.</p></div>
-<div class="card"><div class="ico">▧</div><h3>Jurnal Kenangan</h3><p>Simpan cerita, tanggal penting, dan momen berharga.</p></div>
-<div class="card"><div class="ico">♧</div><h3>Perencana Pernikahan</h3><p>Atur daftar tugas, catatan, dan rencana hari istimewa.</p></div>
-<div class="card"><div class="ico">∞</div><h3>Kesepakatan Kita</h3><p>Tulis hal-hal yang ingin dijaga bersama.</p></div>
-<div class="card"><div class="ico">♡</div><h3>Hitung Mundur</h3><p>Tandai hari pertemuan, hari jadi, atau hari pernikahan.</p></div>
-<div class="card"><div class="ico">❀</div><h3>Surat Cinta</h3><p>Tulis pesan pribadi untuk dibaca pasangan.</p></div>
-<<!doctype html>
+<!doctype html>
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -109,35 +69,4 @@ function randomTruth(){$('truthQ').textContent=truth[Math.floor(Math.random()*tr
 function showCountdown(){let p=JSON.parse(localStorage.getItem('dr_profile')||'{}');if(!p.date){$('countResult').textContent='Isi tanggal spesial terlebih dahulu.';return}let d=Math.ceil((new Date(p.date+'T00:00:00')-new Date())/86400000);$('countResult').textContent=d>0?'Tinggal '+d+' hari menuju hari spesial.':d===0?'Hari spesial kalian tiba hari ini.':'Tanggal tersebut sudah lewat '+Math.abs(d)+' hari.'}
 (function init(){let p=JSON.parse(localStorage.getItem('dr_profile')||'{}');$('name1').value=p.a||'';$('name2').value=p.b||'';$('specialDate').value=p.date||'';if(p.a||p.b)$('welcome').textContent='Selamat datang kembali, '+[p.a,p.b].filter(Boolean).join(' & ')+'.';showCountdown()})();
 </script>
-</body></html>div class="card"><div class="ico">⌂</div><h3>Beranda Kita</h3><p>Lihat ringkasan aktivitas dan hal penting dalam satu tempat.</p></div>
-</div></section>
-<section id="cara" class="center"><div class="eyebrow">MUDAH DIMULAI</div><h2>Ruang kalian, dalam tiga langkah.</h2><div class="steps"><div class="step"><b>01</b><h3>Buat ruang</h3><p class="muted">Mulai dengan nama dan cerita kalian.</p></div><div class="step"><b>02</b><h3>Undang pasangan</h3><p class="muted">Bagikan akses agar bisa digunakan berdua.</p></div><div class="step"><b>03</b><h3>Isi cerita bersama</h3><p class="muted">Simpan kenangan dan rencanakan masa depan.</p></div></div></section>
-<section class="cta"><div class="eyebrow">A LITTLE SPACE FOR TWO HEARTS</div><h2>Ciptakan ruang cerita kalian.</h2><p class="muted">Mulai jelajahi contoh ruang Dua Ruang.</p><button class="btn" onclick="showApp()">Buka Demo Gratis</button></section>
-</main><footer>Dua Ruang · Ruang khusus untuk berdua<br>Demo konsep — belum menerima pembayaran atau menyimpan data ke server.</footer></div>
-<div id="app"><div class="wrap"><header class="dashhead"><div class="brand">Dua Ruang.</div><button class="btn alt" onclick="showLanding()">Kembali ke halaman depan</button></header><div class="eyebrow">RUANG PRIBADI KALIAN</div><section class="dashhero"><div class="eyebrow">SELAMAT DATANG DI RUANG KALIAN</div><h1 id="coupleTitle">Kamu & Pasangan ♡</h1><p class="muted">Satu ruang kecil untuk cerita yang terus bertumbuh.</p><label class="muted">Nama kalian</label><input id="names" placeholder="Contoh: Alya & Bima" style="padding:11px;border:1px solid #ddcec4;border-radius:10px;background:#fffdfa;max-width:350px;width:100%"><button class="btn" onclick="saveNames()">Simpan nama</button></section>
-<div class="eyebrow">JELAJAHI FITUR</div><div class="tiles">
-<div class="tile" onclick="openPanel('game')"><div class="ico">♡</div><h3>Permainan Pasangan</h3><p class="muted">Mainkan pertanyaan seru.</p></div>
-<div class="tile" onclick="openPanel('talk')"><div class="ico">✉</div><h3>Obrolan Mendalam</h3><p class="muted">Mulai percakapan bermakna.</p></div>
-<div class="tile" onclick="openPanel('memory')"><div class="ico">▧</div><h3>Jurnal Kenangan</h3><p class="muted">Catat momen kalian.</p></div>
-<div class="tile" onclick="openPanel('wedding')"><div class="ico">♧</div><h3>Perencana Pernikahan</h3><p class="muted">Susun rencana bersama.</p></div>
-<div class="tile" onclick="openPanel('agreement')"><div class="ico">∞</div><h3>Kesepakatan Kita</h3><p class="muted">Tulis komitmen bersama.</p></div>
-<div class="tile" onclick="openPanel('letter')"><div class="ico">♡</div><h3>Surat Cinta</h3><p class="muted">Tinggalkan pesan manis.</p></div>
-</div><section id="featurePanel" class="panel hidden"><button class="back" onclick="closePanel()">← Kembali ke ruang kita</button><div id="panelContent"></div></section><footer>Mode demo di perangkat ini · Data belum tersinkron dengan pasangan.</footer></div></div>
-<script>
-function showApp(){document.getElementById('landing').style.display='none';document.getElementById('app').style.display='block';window.scrollTo(0,0)}
-function showLanding(){document.getElementById('app').style.display='none';document.getElementById('landing').style.display='block';window.scrollTo(0,0)}
-function saveNames(){let n=document.getElementById('names').value.trim();if(n){document.getElementById('coupleTitle').textContent=n+' ♡';localStorage.setItem('duaRuangNames',n)}}
-let names=localStorage.getItem('duaRuangNames');if(names){document.getElementById('coupleTitle').textContent=names+' ♡';document.getElementById('names').value=names}
-const content={
-game:'<h2>Permainan Pasangan</h2><p class="muted">Pilih satu pertanyaan untuk memulai obrolan santai.</p><div class="card"><p id="question">Apa satu hal sederhana yang selalu membuatmu teringat pasangan?</p><button class="btn" onclick="nextQuestion()">Pertanyaan berikutnya</button></div>',
-talk:'<h2>Obrolan Mendalam</h2><p class="muted">Luangkan waktu untuk saling mendengarkan.</p><label>Topik obrolan</label><select><option>Hubungan dan komunikasi</option><option>Harapan masa depan</option><option>Persiapan pernikahan</option><option>Kenangan bersama</option></select><label>Pertanyaan hari ini</label><p class="card">Hal apa yang ingin lebih sering kita lakukan bersama?</p><textarea placeholder="Tulis jawaban atau catatan kalian..."></textarea><button class="btn" onclick="alert(\'Catatan demo ditulis. Penyimpanan bersama belum aktif.\')">Simpan catatan demo</button>',
-memory:'<h2>Jurnal Kenangan</h2><p class="muted">Simpan cerita kecil yang ingin kalian ingat.</p><label>Judul kenangan</label><input placeholder="Contoh: Hari pertama bertemu"><label>Cerita</label><textarea placeholder="Ceritakan momen ini..."></textarea><button class="btn" onclick="alert(\'Fitur simpan jurnal akan tersedia pada versi terhubung database.\')">Simpan kenangan</button>',
-wedding:'<h2>Perencana Pernikahan</h2><p class="muted">Contoh daftar persiapan yang bisa kalian susun.</p><label><input type="checkbox"> Menentukan perkiraan tanggal</label><br><label><input type="checkbox"> Menyusun daftar tamu</label><br><label><input type="checkbox"> Menentukan konsep acara</label><br><label><input type="checkbox"> Membuat rencana anggaran</label>',
-agreement:'<h2>Kesepakatan Kita</h2><p class="muted">Tuliskan hal yang ingin kalian jaga bersama.</p><textarea placeholder="Contoh: Kita akan saling memberi kabar jika sedang sibuk..."></textarea><button class="btn" onclick="alert(\'Fitur kesepakatan bersama akan aktif pada versi database.\')">Simpan demo</button>',
-letter:'<h2>Surat Cinta</h2><p class="muted">Tuliskan pesan yang ingin dibaca pasangan.</p><label>Untuk</label><input placeholder="Nama pasangan"><label>Pesan</label><textarea placeholder="Ada hal yang ingin kusampaikan..."></textarea><button class="btn" onclick="alert(\'Surat demo siap. Pengiriman ke pasangan belum aktif.\')">Pratinjau surat</button>'
-};
-function openPanel(k){document.getElementById('featurePanel').classList.remove('hidden');document.getElementById('panelContent').innerHTML=content[k];document.getElementById('featurePanel').scrollIntoView({behavior:'smooth'})}
-function closePanel(){document.getElementById('featurePanel').classList.add('hidden')}
-const qs=['Apa satu hal sederhana yang selalu membuatmu teringat pasangan?','Momen apa yang ingin kalian ulangi bersama?','Apa hal baru yang ingin kalian coba sebagai pasangan?','Apa bentuk perhatian kecil yang paling berarti bagimu?'];let qi=0;
-function nextQuestion(){qi=(qi+1)%qs.length;document.getElementById('question').textContent=qs[qi]}
-</script></body></html>
+</body></html>
